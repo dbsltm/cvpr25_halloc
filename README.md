@@ -7,7 +7,7 @@ Official codebase and dataset for the CVPR 2025 paper:
 [Eunkyu Park\*, Minyeong Kim\*, Gunhee Kim](https://vision.snu.ac.kr), Seoul National University  
 (\* equal contribution)
 
-📄 **[Paper PDF](https://arxiv.org/abs/XXXX.XXXXX)** | 📊 **[Project Page](https://dbsltm.github.io/HalLoc.github.io/)** | 📦 **[Dataset Download](#dataset)**
+📄 **[Paper PDF](https://arxiv.org/abs/XXXX.XXXXX)** | 📊 **[Project Page](https://dbsltm.github.io/HalLoc.github.io/)** | 📦 **[Huggingface Dataset Download](https://huggingface.co/datasets/uunicee/HalLoc)**
 
 ---
 
