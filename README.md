@@ -206,18 +206,6 @@ Compute Expected Calibration Error (ECE) and Adaptive Calibration Error (ACE) wi
 python scripts/calibration/calculate_calibration_error_halloc_ece.py --subset vqa
 python scripts/calibration/calculate_calibration_error_internvl_ece.py --subset vqa
 ```
-
----
-
-## Pretrained Models
-
-<!-- TODO: Add download links -->
-| Model | VLM Backbone | Download |
-|-------|-------------|----------|
-| HalLocalizer (embedding) | LLaVA-1.5-7B | _Coming soon_ |
-| HalLocalizer (embedding) | InternVL2-8B | _Coming soon_ |
-| HalLocalizer (text) | VisualBERT | _Coming soon_ |
-
 ---
 
 ## Citation
