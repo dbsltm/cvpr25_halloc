@@ -12,6 +12,12 @@ from PIL import Image
 from torch.utils.data import DataLoader
 from sklearn.metrics import precision_recall_fscore_support, precision_recall_curve, auc
 
+import sys
+from pathlib import Path
+
+# Make the repo root importable when run as `python scripts/evaluate/<script>.py`.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
 from src.model import get_model
 from src.datamodule.dataset import get_dataset
 
